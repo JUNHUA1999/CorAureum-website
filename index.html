@@ -1,0 +1,39 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CorAureum---雷迪克之光 | 摄影视频小说广播剧作品展示</title><meta name="description" content="CorAureum---雷迪克之光，一个展示摄影、视频、小说、广播剧等创意作品的平台。发现精彩创作，分享你的作品。"><meta name="keywords" content="CorAureum,雷迪克之光,摄影,视频,小说,广播剧,作品展示,创意平台"><meta name="author" content="CorAureum"><meta property="og:title" content="CorAureum---雷迪克之光"><meta property="og:description" content="发现精彩创作，摄影、视频、小说、广播剧作品展示平台"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="manifest" href="/manifest.json"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"><style>/* 内联样式确保主题色立即生效，避免闪烁 */
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+    }
+    html.light, html.light body {
+      background-color: #ffffff !important;
+      color: #000000;
+    }
+    html.dark, html.dark body {
+      background-color: #1a1a1a !important;
+      color: #ffffff;
+    }</style><script>// 在 React 加载前立即设置主题，避免闪烁
+    (function() {
+      const isInIframe = window.self !== window.top;
+
+      function applyThemeToDOM(theme) {
+        document.documentElement.classList.remove('light', 'dark');
+        document.documentElement.classList.add(theme);
+        document.documentElement.setAttribute('data-theme', theme);
+      }
+
+      if (isInIframe) {
+        // 监听父窗口主动推送的主题消息
+        window.addEventListener('message', function(event) {
+          if (event.data && typeof event.data.theme === 'string') {
+            const theme = event.data.theme;
+            if (theme === 'light' || theme === 'dark') {
+              applyThemeToDOM(theme);
+            }
+          }
+        });
+      } else {
+        // 非 iframe 环境，使用默认 light 主题
+        applyThemeToDOM('light');
+      }
+    })();</script></head><body><div id="root"></div><script defer="defer" src="bundle.js"></script></body></html>

@@ -1,0 +1,16 @@
+{
+  "name": "CorAureum---雷迪克之光",
+  "short_name": "CorAureum",
+  "description": "摄影、视频、小说、广播剧作品展示平台",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
